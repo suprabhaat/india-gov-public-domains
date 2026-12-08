@@ -36,7 +36,7 @@ Users may use this project for legitimate purposes, including:
 
 ## 4. Prohibited Activities
 
-**You must not use this repository, its dataset, or its crawler to:**
+**You must not use this repository, its dataset, or its crawler including but not limited to:**
 
 - Gain unauthorized access to any system or network.
 - Exploit vulnerabilities without explicit authorization.
