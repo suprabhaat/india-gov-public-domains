@@ -10,10 +10,9 @@
 
 [![Source](https://img.shields.io/badge/Source-IGOD-2447C5?style=for-the-badge)](https://igod.gov.in/)
 [![Status](https://img.shields.io/badge/Crawler-Experimental-orange?style=for-the-badge)](#-crawler-status)
-[![Purpose](https://img.shields.io/badge/Purpose-Research%20Only-green?style=for-the-badge)](#-responsible-use)
 [![License](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey?style=for-the-badge)](https://creativecommons.org/licenses/by/4.0/)
 
-[Dataset](#-dataset) · [Crawler](#-crawler) · [Disclaimer](DISCLAIMER.md) · [Responsible Use](#-responsible-use)
+[Dataset](#-dataset) · [Crawler](#-crawler) · [Disclaimer](DISCLAIMER.md)
 
 </div>
 
