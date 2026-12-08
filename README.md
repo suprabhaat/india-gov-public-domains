@@ -202,20 +202,25 @@ The maintainers are not responsible for misuse of this repository, its crawler, 
 
 Read the complete [DISCLAIMER.md](DISCLAIMER.md).
 
+
+
 ## 📄 Licensing
 
-This project distinguishes between original software and collected data.
+The entire project, including the crawler source code and extracted dataset, is distributed under the **Creative Commons Attribution 4.0 International (CC BY 4.0)** license.
 
 | Component | License |
 |---|---|
-| Extracted dataset | CC BY 4.0, where rights permit |
-| Crawler source code | MIT, if separately licensed |
-| Third-party websites and content | Remain subject to their respective owners' rights and terms |
+| Crawler source code | CC BY 4.0 |
+| Extracted URL dataset | CC BY 4.0 |
+| Documentation | CC BY 4.0 |
 
-- [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/)
-- [MIT License](https://opensource.org/license/mit)
 
-The dataset license does not grant rights to third-party website content or override applicable source terms.
+You must provide appropriate attribution, include a link to the license, and indicate whether changes were made.
+
+**License:** [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/)
+
+> Third-party websites, linked resources, and their content are not relicensed by this project. Their respective owners' rights and terms continue to apply.
+
 
 ## 🤝 Contributions
 
@@ -240,9 +245,9 @@ Before submitting changes:
 
 <div align="center">
 
-### Built for research. Shared for transparency.
+### Shared for transparency.
 
-**Use responsibly. Respect infrastructure. Obtain authorization.**
+**Use responsibly. Respect infrastructure.**
 
 </div>
 
