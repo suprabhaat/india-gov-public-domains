@@ -104,13 +104,13 @@ bun install
 ### Execution
 
 ```bash
-bun run igod-fast.ts
+bun run crawler.ts
 ```
 
 If you encounter certificate verification errors, the crawler has an optional insecure TLS mode:
 
 ```bash
-IGOD_INSECURE_TLS=1 bun run igod-fast.ts
+IGOD_INSECURE_TLS=1 bun run crawler.ts
 ```
 
 > [!CAUTION]
